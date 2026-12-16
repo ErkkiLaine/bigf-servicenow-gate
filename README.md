@@ -1,11 +1,13 @@
-# BIGF v2.4 Runtime Gate for ServiceNow Change Management
+# BIGF v3.0 Runtime Gate for ServiceNow Change Management
 
-**Zero-dependency ServiceNow ITSM enforcement module for the Business Impact Governance Framework (BIGF v2.4).**
+[![License](https://img.shields.io/badge/License-AGPL--3.0%20%2F%20Commercial-blue.svg)](LICENSE)
+[![BIGF Spec](https://img.shields.io/badge/BIGF%20Spec-v3.0.0-brightgreen.svg)](https://bigf-spec.org/)
 
-**Author & Copyright Holder:** Erkki Laine  
-**Core Specification (Zenodo):** [DOI 10.5281/zenodo.24215776](https://doi.org/10.5281/zenodo.24215776)  
-**Compiler & Studio:** [github.com/ErkkiLaine/bigf-gate-studio](https://github.com/ErkkiLaine/bigf-gate-studio)
+Zero-dependency ServiceNow ITSM enforcement module for the **Business Impact Governance Framework (BIGF v3.0)**.
 
+- **Author & Copyright Holder:** Erkki Laine
+- **Canonical Specification (v3.0.0):** https://bigf-spec.org/ ([`ErkkiLaine/bigf-framework`](https://github.com/ErkkiLaine/bigf-framework))
+- **Compiler & Studio:** https://erkkilaine.github.io/bigf-gate-studio/ ([`ErkkiLaine/bigf-gate-studio`](https://github.com/ErkkiLaine/bigf-gate-studio))
 ---
 
 ## Overview
