@@ -6,9 +6,7 @@ authors:
   - family-names: "Laine"
     given-names: "Erkki"
     orcid: "https://orcid.org/0009-0006-7006-9833"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.24215776"
+
 repository-code: "https://github.com/ErkkiLaine/bigf-servicenow-gate"
 url: "https://bigf-spec.org/"
 license: "AGPL-3.0-only"
